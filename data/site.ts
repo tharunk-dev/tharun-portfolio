@@ -1,20 +1,20 @@
 
 export const SITE = {
-  name: "Tharun K",
-  role: "Software Development Engineer",
+  name: "Tharun Reddy",
+  role: "Senior Software Developer",
   tagline: "Building scalable, high‑performance applications across web and cloud.",
-  location: "San Jose, CA",
-  email: "tharunk.codes@gmail.com",
+  location: "Phoenix, AZ",
+  email: "ktharunreddy2@gmail.com",
   github: "https://github.com/tharunk-dev",
-  linkedin: "https://linkedin.com/in/tharunkdev/", // placeholder as requested
-  resumeUrl: "/Tharun K_Software Developement Engineer.pdf",
+  linkedin: "https://www.linkedin.com/in/tharunk98/", // placeholder as requested
+  resumeUrl: "/Tharun Reddy K_ Senior Software Developer.docx",
 };
 
 export const SKILLS = [
-  "Java", "Spring Boot", "REST APIs", "Microservices", "SQL", "NoSQL",
-  "Kafka", "Docker", "Kubernetes", "Jenkins", "CI/CD",
-  "React", "Node.js", "JavaScript", "TypeScript", "AWS (ECS, EC2, S3, RDS, VPC, IAM)",
-  "GCP", "Redis", "RabbitMQ", "MongoDB", "MySQL",
+  "Java", "Spring Boot", "Spring Security", "REST APIs", "Microservices Architecture", "SQL", "NoSQL",
+  "Apache Kafka", "Docker", "Kubernetes", "Jenkins", "CI/CD Pipelines",
+  "Angular", "AngularJS", "JavaScript", "TypeScript",
+  "AWS (EC2, Lambda, ECR)", "MongoDB", "MySQL", "Oracle", "RabbitMQ"
 ];
 
 export type Project = {
@@ -87,40 +87,25 @@ export const PROJECTS: Project[] = [
 
 export const EXPERIENCE = [
   {
-    role: "Software Engineer II",
-    company: "Goldman Sachs",
-    period: "Jun 2023 – Present",
-    bullets: [
-      "Java microservices for Marcus digital banking; 1M+ daily requests; 99.9% uptime",
-      "Optimized SQL/NoSQL; page load −30%, DB latency 200ms→120ms",
-      "Integrated Spring Boot services with React; feature delivery +25%",
-      "Jenkins + Docker + K8s: release cycle 2w→3d; deployment errors −40%",
-      "Design discussions enabling 2× concurrent users under strict compliance",
-    ],
+    role: "Senior Software Developer",
+    company: "Zscaler",
+    period: "SEP 2022 – Present",
   },
   {
-    role: "Software Development Engineer",
-    company: "Qualcomm",
-    period: "Dec 2020 – Jul 2022",
-    bullets: [
-      "Java microservices for Snapdragon platform; supported top OEMs",
-      "REST APIs improved cross‑team interoperability (FW/OS/App)",
-      "Multithreaded pipelines; backend latency −35%",
-      "Jenkins/Docker/K8s CI/CD: 3w→5d; errors −40%",
-      "Designed scalable services for 1M+ concurrent device connections",
-    ],
+    role: "Software Developmenr",
+    company: "Verisk",
+    period: "Dec 2020 – Aug 2022",
   },
   {
-    role: "Associate Software Engineer",
-    company: "Cognizant",
-    period: "Aug 2019 – Nov 2020",
-    bullets: [
-      "Distributed backends in Java + Spring Boot for real‑time sync",
-      "Monolith→microservices migration; deployment downtime −50%",
-      "3rd‑party payments/auth/messaging integrations; secure transactions",
-      "JUnit/Mockito tests to 85% coverage; prod bugs −30%",
-      "AWS ECS/S3/RDS deploys with HA and DR readiness",
-    ],
+    role: "Software Develoer",
+    company: "Avhana Health",
+    period: "Dec 2018 – Nov 2020",
+  },
+  {
+    
+    role: "Associate Software Developer",
+    company: "Iprism Technologies ",
+    period: "May 2016 – Nov 2018",
   },
 ];
 

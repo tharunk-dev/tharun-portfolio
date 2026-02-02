@@ -1,4 +1,5 @@
 "use client";
+
 import Section from "@/components/Section";
 import { SITE } from "@/data/site";
 import { Github, Linkedin, Mail } from "lucide-react";
@@ -28,16 +29,13 @@ export default function ContactPage() {
           href={`mailto:${SITE.email}`}
           className="text-lg text-brand hover:underline flex items-center gap-2"
         >
-          <Mail size={22} /> {SITE.email}
+          <Mail size={22} />
+          {SITE.email}
         </a>
 
         {/* ✉️ Send Message Button */}
         <motion.a
-          href={`mailto:${encodeURIComponent(SITE.email)}?subject=${encodeURIComponent(
-            "Let's Connect - Portfolio Inquiry"
-          )}&body=${encodeURIComponent(
-            "Hi Tharun,\n\nI came across your portfolio and would like to connect regarding..."
-          )}`}
+          href={`mailto:${SITE.email}?subject=Let's%20Connect%20-%20Portfolio%20Inquiry&body=Hi%20Tharun,%0D%0A%0D%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect%20regarding...`}
           className="relative inline-flex items-center justify-center px-6 py-3 text-white font-medium rounded-lg overflow-hidden group"
           target="_blank"
           rel="noopener noreferrer"
@@ -99,8 +97,9 @@ export default function ContactPage() {
         transition={{ delay: 0.4, duration: 0.6 }}
         className="text-text-muted mt-12 max-w-lg mx-auto leading-relaxed"
       >
-        Let’s collaborate on innovative projects! Whether it’s a full-stack build,
-        data-driven app, or cloud solution — I’d love to connect and discuss ideas.
+        Let’s collaborate on building secure, scalable applications and
+        cloud-native solutions. I’m always open to discussing engineering
+        challenges, system design, and impactful software projects.
       </motion.p>
     </Section>
   );

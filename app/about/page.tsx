@@ -24,17 +24,18 @@ export default function AboutPage() {
         transition={{ delay: 0.2, duration: 0.8 }}
       >
         <p>
-          I’m <span className="font-semibold text-white">Tharun K</span>, a
-          Software Development Engineer passionate about building
+          I’m <span className="font-semibold text-white">Tharun Reddy</span>, a
+          senior Software Engineer passionate about building
           high-performance and scalable applications across web and cloud.
         </p>
         <p className="mt-4">
-          I enjoy turning complex problems into simple, elegant solutions using
-          technologies like <span className="font-medium text-white">React</span>
-          , <span className="font-medium text-white">Node.js</span>,{" "}
-          <span className="font-medium text-white">TypeScript</span>,{" "}
-          <span className="font-medium text-white">AWS</span>, and{" "}
-          <span className="font-medium text-white">MongoDB</span>.
+          I enjoy turning complex problems into simple, elegant solutions by building
+          secure and scalable systems using{" "}
+          <span className="font-medium text-white">Java</span>,{" "}
+          <span className="font-medium text-white">Spring Boot</span>,{" "}
+          <span className="font-medium text-white">Microservices</span>,{" "}
+          <span className="font-medium text-white">Angular</span>, and{" "}
+          <span className="font-medium text-white">AWS</span>.
         </p>
       </motion.div>
 
